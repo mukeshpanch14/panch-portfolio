@@ -36,7 +36,7 @@
     </div>
 
     {# Social links #}
-    {% if SOCIAL %}
+    {% if SOCIAL or FEED_ALL_ATOM %}
     <hr class="sidebar__divider" />
     <div class="sidebar__social">
       {% for name, link in SOCIAL %}
@@ -44,6 +44,11 @@
         {{ icon(name) }}
       </a>
       {% endfor %}
+      {% if FEED_ALL_ATOM %}
+      <a href="{{ SITEURL }}/{{ FEED_ALL_ATOM }}" type="application/atom+xml" title="Subscribe via RSS/Atom feed" aria-label="Subscribe via RSS/Atom feed">
+        {{ icon('rss') }}
+      </a>
+      {% endif %}
     </div>
     {% endif %}
 
