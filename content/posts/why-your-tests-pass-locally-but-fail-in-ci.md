@@ -44,7 +44,7 @@ Here's the key insight most developers miss:
 
 When you check out your branch and run tests, you're running against your branch's code — and only your branch's code. Your working tree looks exactly like your latest commit.
 
-```
+```text
 main:             A --- B --- C --- D --- E     (main has moved ahead)
                    \
 your-branch:        F --- G --- H               (your work)
@@ -56,7 +56,7 @@ Locally, you're sitting on commit **H**. Your tests run against the snapshot at 
 
 When you open a PR, GitHub Actions runs `actions/checkout@v4`. This action doesn't simply clone your branch. For pull request events, it checks out a **merge commit** — a temporary commit that combines your branch with the latest `main`:
 
-```
+```text
 main:             A --- B --- C --- D --- E
                    \                       \
 your-branch:        F --- G --- H --------- M   (merge commit)
@@ -155,7 +155,7 @@ You can verify this by adding a debug step to your workflow:
 
 For a PR, you'll see something like:
 
-```
+```text
 github.ref: refs/pull/42/merge
 github.sha: abc123def456
 

@@ -1,0 +1,13 @@
+{# Short author box shown under each post. Bio text comes from AUTHOR_BIO in pelicanconf.py #}
+{% if AUTHOR_BIO %}
+<aside class="author-box" aria-label="About the author">
+  {% if SITELOGO %}
+  <img class="author-box__avatar" src="{{ SITELOGO }}" alt="{{ article.author }}" width="56" height="56" loading="lazy" />
+  {% endif %}
+  <div class="author-box__text">
+    <p class="author-box__name">Written by {{ article.author }}</p>
+    <p class="author-box__bio">{{ AUTHOR_BIO }}</p>
+    <a class="author-box__more" href="{{ SITEURL }}/pages/about.html">More about me</a>
+  </div>
+</aside>
+{% endif %}

@@ -2,7 +2,7 @@
 title: "Claude Has Three Different Memories. Here's What Each One Actually Does."
 date: 2026-07-11 10:00
 modified: 2026-07-11
-category: Technology
+category: Claude Code
 tags:
   - claude
   - claude-internals
@@ -14,6 +14,7 @@ slug: claude-memory-internals
 author: Panch Mukesh
 summary: claude.ai, the Claude API, and Claude Code each ship something called "memory" — and they're three unrelated systems. Here's what each one actually stores, and which one you're using right now.
 status: published
+series: Claude Code internals
 ---
 
 Someone told me recently that they'd asked claude.ai to "remember" something, then opened Claude Code the next day expecting it to already know. It didn't. They assumed a bug. There wasn't one — they'd just run into the fact that "Claude has memory" is three completely different claims depending on which product is in front of you.

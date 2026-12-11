@@ -2,7 +2,7 @@
 title: "Opus Plans, Sonnet Builds, Haiku Documents. The Hard Part Is the Handoff."
 date: 2026-10-11 10:00
 modified: 2026-10-11
-category: Technology
+category: Claude Code
 tags:
   - claude
   - ai
@@ -13,6 +13,7 @@ slug: subagent-handoff-architecture
 author: Panch Mukesh
 summary: Picking a model per sub-agent takes one line of config. Making the work survive the trip between them takes a handoff contract — here's how to design one.
 status: published
+series: Claude Code internals
 ---
 
 I recently built a feature that needed real design work: several upstream data sources, a non-trivial computation layer, and an API on top. I split it by model. Opus did the architecture and the computation design. Sonnet built the API layer once the computation was in place. Haiku wrote the docs and fixed lint errors.

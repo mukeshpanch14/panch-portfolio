@@ -2,7 +2,7 @@
 title: "Behind the Scenes of Your GenAI App"
 date: 2026-03-19 10:00
 modified: 2026-03-19
-category: Technology
+category: LLM Engineering
 tags:
   - genai
   - llm

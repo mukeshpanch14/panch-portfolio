@@ -1,7 +1,7 @@
 ---
 title: "Caching While Coding with Claude Code — What's Actually Happening Under the Hood"
 date: 2026-03-29 15:39
-category: Technology
+category: Claude Code
 tags:
   - claude
   - ai
@@ -14,6 +14,7 @@ slug: caching-while-coding-with-claude-code
 author: Panch Mukesh
 summary: I tracked 65 days, 1,142 sessions, and 1.83 billion cache read tokens. Here's what's actually happening every time you run Claude Code — and why you're probably already benefiting from it without knowing.
 status: published
+series: Claude Code internals
 ---
 
 I built a small dashboard to track my Claude Code usage. Nothing fancy — just a localhost app that reads session data and surfaces token stats. I left it running for a couple of months and forgot about it.
@@ -88,7 +89,7 @@ This one ran for 2 hours and 57 minutes on one of my projects. 230 assistant tur
 
 The per-turn data is striking:
 
-```
+```text
 avg_input_tokens:
   turns 1–10:    2.4 tokens
   turns 50–100:  1.55 tokens

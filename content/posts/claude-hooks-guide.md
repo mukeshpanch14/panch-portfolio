@@ -2,7 +2,7 @@
 title: "Claude Code Hooks: Get Notified When It Needs You"
 date: 2026-02-23 10:00
 modified: 2026-02-23
-category: Technology
+category: Claude Code
 tags:
   - claude
   - ai
@@ -213,4 +213,4 @@ The hook should never be the reason Claude gets stuck.
 
 Once you have basic notifications working, you'll quickly notice the next problem: if you have Claude Code open in multiple terminals at once, all the notifications look the same. You can't tell which terminal is asking for your attention.
 
-That's a solvable problem — and it's what the next post covers.
+That's a solvable problem — and it's what [the next post]({filename}claude-multi-terminal-session-labels.md) covers.
