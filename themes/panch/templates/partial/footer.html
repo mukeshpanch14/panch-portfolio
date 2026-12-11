@@ -11,6 +11,9 @@
     {% endif %}
   </span>
   <span>
+    {% if FEED_ALL_ATOM %}
+    <a href="{{ SITEURL }}/{{ FEED_ALL_ATOM }}" type="application/atom+xml">RSS/Atom feed</a> ·
+    {% endif %}
     Powered by <a href="https://getpelican.com/" target="_blank" rel="noopener">Pelican</a>.
   </span>
 </footer>
