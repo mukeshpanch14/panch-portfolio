@@ -19,7 +19,7 @@
 {% include "partial/jsonld_article.html" %}
 {% endblock %}
 
-{% block title %} – {{ article.title|striptags|escape }}{% endblock %}
+{% block title %}{{ article.title|striptags|escape }} – {% endblock %}
 
 {% block content %}
 {# ── Dark hero section ───────────────────────────── #}
@@ -60,6 +60,9 @@
     {% endfor %}
   </div>
   {% endif %}
+
+  {# Author box #}
+  {% include "partial/author_box.html" %}
 
   {# Social share #}
   <div class="social-share">
@@ -105,30 +108,28 @@
   </div>
   {% endif %}
 
-  {# Series navigation #}
+  {# Series navigation: every post with the same `Series:` metadata, oldest first #}
   {% if article.series %}
-  <div class="related-posts" style="margin-top:28px;">
+  {% set series_posts = articles|selectattr('series', 'defined')|selectattr('series', 'equalto', article.series)|sort(attribute='date')|list %}
+  {% if series_posts|length > 1 %}
+  {% set sns = namespace(index=1) %}
+  {% for a in series_posts %}{% if a.slug == article.slug %}{% set sns.index = loop.index %}{% endif %}{% endfor %}
+  <div class="related-posts series-nav" style="margin-top:28px;">
     {% set text = SERIES_TEXT|default('Part %(index)s of the %(name)s series') %}
     <h4 style="font-family:var(--serif);font-size:1.1rem;margin:0 0 12px;">
-      {{ text|format(index=article.series.index, name=article.series.name) }}
+      {{ text|format(index=sns.index, name=article.series) }}
     </h4>
-    {% if article.series.all_previous %}
-    <p style="font-weight:600;font-size:0.85rem;margin:0 0 6px;color:var(--text-muted);">Previous</p>
-    <ul style="list-style:none;margin:0 0 12px;padding:0;">
-    {% for a in article.series.all_previous %}
-      <li><a href="{{ SITEURL }}/{{ a.url }}" style="font-size:0.9rem;">{{ a.title }}</a></li>
+    <ol style="margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:6px;">
+    {% for a in series_posts %}
+      {% if a.slug == article.slug %}
+      <li style="font-size:0.95rem;"><strong>{{ a.title }}</strong> <span style="color:var(--text-muted);">(this post)</span></li>
+      {% else %}
+      <li style="font-size:0.95rem;"><a href="{{ SITEURL }}/{{ a.url }}">{{ a.title }}</a></li>
+      {% endif %}
     {% endfor %}
-    </ul>
-    {% endif %}
-    {% if article.series.all_next %}
-    <p style="font-weight:600;font-size:0.85rem;margin:0 0 6px;color:var(--text-muted);">Next</p>
-    <ul style="list-style:none;margin:0;padding:0;">
-    {% for a in article.series.all_next %}
-      <li><a href="{{ SITEURL }}/{{ a.url }}" style="font-size:0.9rem;">{{ a.title }}</a></li>
-    {% endfor %}
-    </ul>
-    {% endif %}
+    </ol>
   </div>
+  {% endif %}
   {% endif %}
 
   {# Comments #}

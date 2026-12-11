@@ -1,7 +1,7 @@
 ---
 title: "Unlocking the Power of API Testing: Ensuring Robust, Secure, and Scalable Systems"
 date: 2025-09-12 10:00
-category: Technology
+category: Development
 tags:
   - api-testing
   - software-testing

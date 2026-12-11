@@ -30,7 +30,8 @@
   {% include "partial/og.html" %}
   {% endblock %}
 
-  <title>{{ SITENAME }}{% block title %}{% endblock %}</title>
+  {# Page/post title first, site name last, so search results keep the topic visible #}
+  <title>{% block title %}{% endblock %}{{ SITENAME }}</title>
   {% if output_file == 'index.html' %}
   <link rel="canonical" href="{{ SITEURL }}/" />
   {% else %}

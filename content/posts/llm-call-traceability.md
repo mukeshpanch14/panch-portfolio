@@ -2,7 +2,7 @@
 title: "LLM Call Traceability: Why You Need It and How to Start with OpenTelemetry"
 date: 2026-10-18 10:00
 modified: 2026-10-18
-category: Technology
+category: LLM Engineering
 tags:
   - llm
   - ai

@@ -2,7 +2,7 @@
 title: "Claude Code Hooks: Auto-Label Every Terminal Session"
 date: 2026-02-27 10:00
 modified: 2026-02-27
-category: Technology
+category: Claude Code
 tags:
   - claude
   - agentic-coding
@@ -17,7 +17,7 @@ status: published
 ---
 
 
-Once you set up Claude Code notifications, you start using Claude more aggressively. More terminals, more tasks running in parallel. One fixing a bug, one writing tests, one refactoring a module.
+Once you [set up Claude Code notifications]({filename}claude-hooks-guide.md), you start using Claude more aggressively. More terminals, more tasks running in parallel. One fixing a bug, one writing tests, one refactoring a module.
 
 And then your phone buzzes.
 

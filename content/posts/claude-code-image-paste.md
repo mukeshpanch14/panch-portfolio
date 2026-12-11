@@ -2,7 +2,7 @@
 title: "How Claude Code Image Paste Actually Works"
 date: 2026-03-20 10:00
 modified: 2026-03-20
-category: Technology
+category: Claude Code
 tags:
   - claude
   - ai

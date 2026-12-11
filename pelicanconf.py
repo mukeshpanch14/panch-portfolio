@@ -1,3 +1,5 @@
+from datetime import date
+
 AUTHOR = 'Panch Mukesh'
 SITENAME = 'Panch Mukesh'
 SITEURL = ""
@@ -46,6 +48,7 @@ SITEURL = ''
 # Flex theme navigation
 MAIN_MENU = True
 MENUITEMS = (
+    ('Start Here', '/pages/start-here.html'),
     ('About Me', '/pages/about.html'),
     ('Archives', '/archives.html'),
     ('Categories', '/categories.html'),
@@ -59,13 +62,19 @@ SOCIAL = (
 )
 
 # Flex theme additional settings
-COPYRIGHT_YEAR = 2025
+COPYRIGHT_YEAR = date.today().year  # set at build time so the footer never goes stale
 COPYRIGHT_NAME = 'Panch Mukesh'
 CC_LICENSE = {
     'name': 'Creative Commons Attribution-ShareAlike',
     'version': '4.0',
     'slug': 'by-sa'
 }
+
+# Short bio for the author box under each post (theme partial/author_box.html)
+AUTHOR_BIO = (
+    "I'm a full stack developer with a passion for building scalable systems, "
+    "exploring cloud-native technologies, and sharing what I learn along the way."
+)
 
 # Flex theme sidebar
 SIDEBAR_ON_INDEX = True

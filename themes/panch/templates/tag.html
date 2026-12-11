@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "partial/icons.html" import icon_arrow_right %}
 
-{% block title %} – #{{ tag }}{% endblock %}
+{% block title %}#{{ tag }} – {% endblock %}
 
 {% block description %}{{ articles|count }} post{% if articles|count != 1 %}s{% endif %} tagged #{{ tag }} on {{ SITENAME }}: {{ articles|map(attribute='title')|map('striptags')|join('; ')|truncate(110) }}{% endblock %}
 

@@ -636,6 +636,50 @@ a:hover { color: var(--accent-hover); text-decoration: underline; }
   text-decoration: none;
 }
 
+/* ── Author box (under each post) ────────────────────────── */
+.author-box {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin: 0 0 24px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.author-box__avatar {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent);
+}
+
+.author-box__text p { margin: 0; }
+
+.author-box__name {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 1rem;
+  color: var(--text);
+}
+
+.author-box__bio {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin-top: 4px !important;
+}
+
+.author-box__more {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: var(--accent);
+}
+
 /* ── Social Share ────────────────────────────────────────── */
 .social-share {
   text-align: center;

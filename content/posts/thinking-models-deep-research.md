@@ -2,7 +2,7 @@
 title: "Let It Think, Let It Search: When Reasoning Models and Deep Research Are Worth the Wait"
 date: 2026-11-08 10:00
 modified: 2026-11-08
-category: Technology
+category: LLM Engineering
 tags:
   - llm
   - ai

@@ -21,7 +21,7 @@ Use this exact format (field order matters for readability):
 Title: <extracted from H1>
 Date: <today's date as YYYY-MM-DD> 10:00
 Modified: <today's date as YYYY-MM-DD>
-Category: Technology
+Category: <see field conventions below>
 Tags: <comma-separated lowercase tags — pick 4–7 relevant ones from the content>
 Slug: <derived from filename>
 Author: Panch Mukesh
@@ -31,7 +31,8 @@ Status: published
 
 ## Field conventions for this project
 
-- **Category** is always `Technology` unless the post is clearly non-technical (e.g. personal essays → `Personal`).
+- **Category**: pick the one that matches the post's main subject: `Claude Code` (Claude Code setup and internals), `LLM Engineering` (building and running LLM apps), `Python`, `Development` (testing, CI and dev practices), `General` (team and personal essays). Use `Technology` for anything else.
+- **Series** (optional): add `Series: Claude Code internals` (or another series name) after Status when the post is part of a series; the theme lists every post in the series under each one.
 - **Author** is always `Panch Mukesh`.
 - **Tags**: lowercase, hyphenated for multi-word (e.g. `developer-tools`, `agentic-coding`). Pick tags that reflect the post's primary topics. Common tags already in use: `ai`, `claude`, `agentic-coding`, `productivity`, `software-development`, `developer-tools`, `llm`, `context-engineering`, `github`, `mcp`, `python`, `automation`.
 - **Summary**: write it fresh from the content — don't copy the intro sentence verbatim. Make it useful as a social/RSS snippet.

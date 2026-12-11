@@ -6,7 +6,7 @@
 {% include "partial/og.html" %}
 {% endblock %}
 
-{% block title %} – {{ page.title|striptags|escape }}{% endblock %}
+{% block title %}{{ page.title|striptags|escape }} – {% endblock %}
 
 {% block content %}
 <div class="article-hero">

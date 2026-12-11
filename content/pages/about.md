@@ -1,6 +1,6 @@
 Title: About Me
 Date: 2024-01-15
-Modified: 2024-01-15
+Modified: 2026-12-11
 Slug: about
 Status: published
 Save_as: pages/about.html
@@ -9,22 +9,26 @@ Welcome to my personal website! I'm Panch Mukesh, a passionate software develope
 
 ## Professional Background
 
-With 8+ years of application development experience, I am proficient in Python application development, Flask, FastAPI API frameworks and databases
+With 8+ years of application development experience, I am proficient in Python application development, the Flask and FastAPI frameworks, and databases
 (SQL & NoSQL), MLOps, GenAI. I also excel at building robust CI/CD pipelines with GitHub Actions and deploying applications in both managed services
-and Kubernetes environments, particularly for multi-tenant applications. I have an expertise in cloud platforms like GCP, AWS, and Azure, Snowflake ready to
-design, architect, deliver eﬃcient, cutting-edge solutions.
+and Kubernetes environments, particularly for multi-tenant applications. I have expertise in cloud platforms like GCP, AWS and Azure, and in Snowflake, ready to
+design, architect and deliver efficient, cutting-edge solutions.
 
 ## Skills
 
-### Programming Languages
+### Languages & Frameworks
 - Python
 - PySpark
 - Django/Flask/FastAPI
-- Kubernetes
+
+### Databases
 - PostgreSQL/MongoDB
 - Redis
-- Git/GitHub
+
+### Cloud & DevOps
+- Kubernetes
 - Docker
+- Git/GitHub
 - AWS/GCP/Azure
 
 
