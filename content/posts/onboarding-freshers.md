@@ -1,5 +1,6 @@
 ---
 title: "Guiding Fresh Faces: A Seamless Introduction to Your Tech Team"
+seo_title: "Onboarding Fresh Developers into Your Tech Team"
 date: 2025-09-12 10:00
 modified: 2025-09-12
 category: General

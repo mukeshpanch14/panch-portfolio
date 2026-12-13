@@ -1,5 +1,6 @@
 ---
 title: "Configurable Python Virtual Environments with Pipenv Categories"
+seo_title: "Pipenv Categories for Leaner Python Environments"
 date: 2025-09-12 10:00
 modified: 2026-10-12
 category: Python

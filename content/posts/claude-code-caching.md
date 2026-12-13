@@ -1,5 +1,6 @@
 ---
 title: "Caching While Coding with Claude Code — What's Actually Happening Under the Hood"
+seo_title: "Claude Code Prompt Caching: What 1,142 Sessions Show"
 date: 2026-03-29 15:39
 category: Claude Code
 tags:

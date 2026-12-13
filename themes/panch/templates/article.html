@@ -19,7 +19,8 @@
 {% include "partial/jsonld_article.html" %}
 {% endblock %}
 
-{% block title %}{{ article.title|striptags|escape }} – {% endblock %}
+{# seo_title (optional metadata) is a shorter title for search results; the page headline stays article.title #}
+{% block title %}{{ (article.seo_title or article.title)|striptags|escape }} – {% endblock %}
 
 {% block content %}
 {# ── Dark hero section ───────────────────────────── #}

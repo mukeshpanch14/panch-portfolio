@@ -1,5 +1,6 @@
 ---
 title: "Scaling Smarter with KEDA: Event-Driven Autoscaling for Kubernetes"
+seo_title: "KEDA: Event-Driven Autoscaling for Kubernetes"
 date: 2025-09-25 10:00
 modified: 2026-10-12
 category: Technology
