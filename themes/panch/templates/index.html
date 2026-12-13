@@ -2,7 +2,7 @@
 {% from "partial/icons.html" import icon_arrow_right %}
 
 {# Home page: the site name is the topic, so the title is just the site name #}
-{% block title %}{% endblock %}
+{% block title %}{% if HOME_SEO_TITLE %}{{ HOME_SEO_TITLE|escape }} – {% endif %}{% endblock %}
 
 {% block meta %}
 {{ super() }}

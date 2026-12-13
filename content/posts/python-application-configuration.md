@@ -1,5 +1,6 @@
 ---
 title: "Python Application Configuration: ConfigParser vs python-decouple"
+seo_title: "Python Config: ConfigParser vs python-decouple"
 date: 2025-09-12 10:00
 modified: 2026-10-12
 category: Python

@@ -1,5 +1,6 @@
 ---
 title: "Opus Plans, Sonnet Builds, Haiku Documents. The Hard Part Is the Handoff."
+seo_title: "Claude Code Subagents: Designing the Handoff"
 date: 2026-10-11 10:00
 modified: 2026-10-11
 category: Claude Code

@@ -113,7 +113,28 @@ OG_IMAGE = '/images/apple-touch-icon.png'
 
 # Plugins
 PLUGIN_PATHS = ['plugins']
-PLUGINS = ['sitemap', 'og_cards']
+PLUGINS = ['sitemap', 'og_cards', 'redirects']
+
+# Old URLs that Google still knows but that no longer exist (plugins/redirects).
+# Each gets a small page that forwards to the closest live page.
+# Tags removed from posts on 2026-10-11, and listing pages left over from when
+# the site showed 2 posts per page (DEFAULT_PAGINATION was 2 before Sep 2025).
+REDIRECTS = {
+    'tag/python-decouple.html':       'python-application-configuration.html',
+    'tag/environment-variables.html': 'python-application-configuration.html',
+    'tag/loki.html':                  'scaling-smarter-with-keda.html',
+    'tag/hpa.html':                   'scaling-smarter-with-keda.html',
+    'tag/batch.html':                 'scaling-smarter-with-keda.html',
+    'tag/python2.html':               'tag/python.html',
+    'category/technology3.html':      'category/technology.html',
+    'category/technology4.html':      'category/technology.html',
+    'index3.html':                    '',
+    'index4.html':                    '',
+    'index6.html':                    '',
+}
+
+# Shorter <title> for the home page, so search results show what the blog covers
+HOME_SEO_TITLE = 'Claude Code, LLM Engineering and Python Notes'
 
 SITEMAP = {
     'format': 'xml',

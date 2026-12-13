@@ -1,5 +1,6 @@
 ---
 title: "Claude Has Three Different Memories. Here's What Each One Actually Does."
+seo_title: "How Claude Memory Works: Three Systems Explained"
 date: 2026-07-11 10:00
 modified: 2026-07-11
 category: Claude Code

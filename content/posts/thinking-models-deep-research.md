@@ -1,5 +1,6 @@
 ---
 title: "Let It Think, Let It Search: When Reasoning Models and Deep Research Are Worth the Wait"
+seo_title: "Reasoning Models vs Deep Research: When to Use Each"
 date: 2026-11-08 10:00
 modified: 2026-11-08
 category: LLM Engineering

@@ -1,5 +1,6 @@
 ---
 title: "LLM Call Traceability: Why You Need It and How to Start with OpenTelemetry"
+seo_title: "LLM Tracing with OpenTelemetry: Why and How"
 date: 2026-10-18 10:00
 modified: 2026-10-18
 category: LLM Engineering
