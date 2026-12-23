@@ -36,7 +36,7 @@ Every turn, Claude Code re-sends your whole session to the API: the system promp
 | Cache write, 1-hour lifetime | Stored for the first time, kept longer | 2× |
 | Cache read | Reused from the cache | 0.1×, and lower on some newer models |
 
-So a write is a small, one-time premium, and every read after it is roughly ten times cheaper than processing the same tokens fresh. In a long session, reads should dwarf writes. In my March data the ratio was about **[fill in: your reads-to-writes ratio]** to one.
+So a write is a small, one-time premium, and every read after it is roughly ten times cheaper than processing the same tokens fresh. In a long session, reads should dwarf everything else. In the 65 days I tracked for the March post, the cache served 1.83 billion tokens against 2.93 million tokens I actually typed, about 625 to one.
 
 ---
 
@@ -49,7 +49,7 @@ Usage by model:
    [model]:  1.2k input, 5.3k output, 940.0k cache read, 50.0k cache write
 ```
 
-**[fill in: paste one real Session block from a recent session of yours.]**
+My tracker from the March post predates this screen, but its numbers map onto the same columns. Take the 2 hour 57 minute session I wrote about there: 354 input tokens across 230 turns, about 162 output tokens for every input token, and 25.6 million cache read tokens. Almost everything Claude processed came from the cache.
 
 Input is what you typed plus small per-turn overhead. Cache write is what got stored this session. Cache read is what got reused. If cache read isn't the biggest number by far, something is breaking your cache.
 
@@ -63,7 +63,7 @@ Right under that, newer versions add one line that summarises the whole session'
 Prompt cache (main):   14 requests · 91% of input tokens from cache · 2 misses (last 6m 10s ago, 310.2k tokens re-cached) · 1 expected rebuild (compaction or tool-result clearing) · warm (1h TTL, last activity 40s ago)
 ```
 
-**[fill in: your own line, ideally from a long session.]**
+The closest number I have from my own sessions is the share served from cache, which I measured as cache reads divided by everything that went in. It was 94% for that 3-hour session and 97.1% for another I sampled, so both would sit at the top of the range this line shows.
 
 Piece by piece:
 
@@ -100,7 +100,7 @@ These don't touch the cache:
 - `/rewind`, which goes back to a prefix that's already cached
 - Starting a subagent, which builds its own cache and leaves yours alone (more on handing work to subagents in [this post]({filename}subagent-handoff-architecture.md))
 
-**[fill in: one example from your own sessions, such as a model switch or a mid-session MCP change that shows up as a miss.]**
+My own clearest example of a rebuild came from a reset, not a miss. At turn 80 of that 3-hour session, cache reads dropped to zero and Claude Code wrote 82,269 tokens to the cache in one go, because I had cleared the session. A model switch or an MCP change mid-task looks the same in the numbers: reads fall, and a large write follows.
 
 ---
 
