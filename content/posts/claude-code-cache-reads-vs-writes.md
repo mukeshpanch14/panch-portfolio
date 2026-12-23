@@ -12,7 +12,7 @@ tags:
 slug: claude-code-cache-reads-vs-writes
 author: Panch Mukesh
 summary: What a cache read and a cache write actually are, what each costs, and how to read the new Prompt cache line in Claude Code's /usage screen.
-status: draft
+status: published
 series: Claude Code internals
 ---
 
